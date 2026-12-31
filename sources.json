@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {
+      "domain": "example-news.ma",
+      "name": "Example News (placeholder)",
+      "owner": "Example News SARL",
+      "editorial_policy": "https://example-news.ma/about",
+      "contact": "contact@example-news.ma",
+      "trust": "unrated"
+    }
+  ]
+}
