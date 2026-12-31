@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yaqin-vl"
+version = "0.1.0"
+description = "Arabic-first source verification layer: provenance, claim linking and corrections as public data"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Manadger Tech SARL", email = "contact@manadgerhost.com" }]
+keywords = ["arabic", "provenance", "verification", "misinformation", "open-source"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Internet :: WWW/HTTP :: HTTP Servers",
+]
+
+[project.urls]
+Homepage = "https://github.com/ManadgerTech/yaqin-vl"
+
+[project.scripts]
+yaqin-vl = "yaqin_vl:main"
+
+[tool.setuptools]
+py-modules = ["yaqin_vl"]
